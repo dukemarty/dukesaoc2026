@@ -2,6 +2,13 @@ pom.xml
 pom.xml.asc
 *.jar
 *.class
+
+.calva/
+.clj-kondo/
+.cpcache
+.lsp/
+.vscode/
+
 /lib/
 /classes/
 /target/
@@ -11,4 +18,3 @@ pom.xml.asc
 .lein-plugins/
 .lein-failures
 .nrepl-port
-.cpcache/
