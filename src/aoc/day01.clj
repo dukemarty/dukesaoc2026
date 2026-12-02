@@ -1,6 +1,7 @@
 (ns aoc.day01
   (:require [clojure.string :as str]))
 
+
 (defn read-lines [path]
   (-> path
       slurp
@@ -12,16 +13,11 @@
        (mapv parse-long)))
 
 (def numbers-test1
-  (->> "test/aoc/day01-test1.txt"
-       slurp
-       str/split-lines
-       (map parse-long)))
+  (read-longs "test/aoc/day01-test1.txt"))
 
 (def numbers-input
-  (->> "input/day01.txt"
-       slurp
-       str/split-lines
-       (map parse-long)))
+  (read-longs "input/day01.txt"))
+
 
 (defn part1 [input]
   (print "\n--- Part 1: 3 Most Common ---\n\n")
